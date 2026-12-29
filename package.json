@@ -1,0 +1,13 @@
+{
+  "name": "xiaoman-personal-agent",
+  "version": "2.4.0",
+  "description": "小满 · 可离线复现的个人 Agent 核心",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "demo": "node examples/demo.js",
+    "test": "node --test"
+  }
+}
